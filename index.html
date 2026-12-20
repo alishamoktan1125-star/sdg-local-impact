@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A local health-service directory for Koteshwor, Kathmandu.">
+  <title>Koteshwor Health Connect</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar">
+      <a class="logo" href="#">Koteshwor Health Connect</a>
+      <a href="#services">Health Services</a>
+      <a href="#report">Add a Facility</a>
+    </nav>
+
+    <section class="hero">
+      <p class="eyebrow">SDG 3 · GOOD HEALTH AND WELL-BEING</p>
+      <h1>Find health services around Koteshwor</h1>
+      <p>A local directory to help people discover nearby pharmacies and health facilities in Kathmandu.</p>
+      <a class="hero-button" href="#services">Explore services</a>
+    </section>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h2>Why local health access matters</h2>
+      <p>
+        Finding nearby health facilities, their opening hours and available
+        services can help people make informed decisions when seeking care.
+        This project supports SDG 3 by organising local health-service
+        information in one accessible place.
+      </p>
+      <p class="source-note">
+        Global context: The WHO and World Bank reported that around
+        4.5 billion people were not fully covered by essential health services
+        in 2021. Source:
+        <a href="https://www.who.int/news/item/18-09-2023-world-leaders-commit-to-redouble-efforts-towards-universal-health-coverage-by-2030"
+           target="_blank" rel="noopener">WHO, 2023</a>.
+      </p>
+    </section>
+
+    <section id="services" class="services-section">
+      <h2>Explore local facilities</h2>
+      <p>Search, filter and compare the health facilities you have verified.</p>
+
+      <div class="controls">
+        <label for="searchInput">Search facilities</label>
+        <input id="searchInput" type="search" placeholder="Search by name or location">
+
+        <label for="categoryFilter">Filter by category</label>
+        <select id="categoryFilter">
+          <option value="all">All categories</option>
+        </select>
+
+        <label for="sortSelect">Sort by opening hours</label>
+        <select id="sortSelect">
+          <option value="default">Default order</option>
+          <option value="low">Fewest hours first</option>
+          <option value="high">Most hours first</option>
+        </select>
+
+        <label class="favourite-toggle">
+          <input type="checkbox" id="favouritesOnly">
+          Show favourites only
+        </label>
+      </div>
+
+      <div class="summary" aria-live="polite">
+        <p id="totalCount">Facilities: 0</p>
+        <p id="averageHours">Average opening hours: 0</p>
+        <p id="categoryCount">Categories: 0</p>
+      </div>
+
+      <div id="facilityList" class="facility-grid" aria-live="polite">
+        <p>Loading facilities...</p>
+      </div>
+    </section>
+
+    <section id="report" class="report-section">
+      <h2>Suggest a health facility</h2>
+      <p>Enter information you have personally checked. New submissions are saved in this browser.</p>
+
+      <form id="facilityForm">
+        <label for="facilityName">Facility name</label>
+        <input id="facilityName" name="name" type="text" required>
+
+        <label for="facilityLocation">Location</label>
+        <input id="facilityLocation" name="location" type="text" required>
+
+        <label for="facilityCategory">Facility type</label>
+        <select id="facilityCategory" name="category" required>
+          <option value="">Choose a category</option>
+          <option value="Pharmacy">Pharmacy</option>
+          <option value="Clinic">Clinic</option>
+          <option value="Hospital">Hospital</option>
+          <option value="Health Post">Health Post</option>
+          <option value="Other">Other</option>
+        </select>
+
+        <label for="facilityHours">Opening hours per day (number)</label>
+        <input id="facilityHours" name="hours" type="number" min="0" max="24" step="0.5" required>
+
+        <label for="facilityOpening">Opening time</label>
+        <input id="facilityOpening" name="opening" type="text" placeholder="e.g. 7:00 AM" required>
+
+        <label for="facilityClosing">Closing time</label>
+        <input id="facilityClosing" name="closing" type="text" placeholder="e.g. 8:00 PM" required>
+
+        <label for="facilityServices">Available services</label>
+        <textarea id="facilityServices" name="services" required></textarea>
+
+        <label for="facilitySource">How did you verify this information?</label>
+        <input id="facilitySource" name="source" type="text" placeholder="e.g. Visited facility / phone confirmation" required>
+
+        <button type="submit">Add facility</button>
+        <p id="formMessage" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Student project · SDG 3: Good Health and Well-being · Koteshwor, Kathmandu</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

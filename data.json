@@ -1,0 +1,168 @@
+
+[
+  {
+    "id": 1,
+    "name": "Sharnma Medical",
+    "location": "Balkumari",
+    "category": "Pharmacy",
+    "hours": 13,
+    "opening": "8:00 AM",
+    "closing": "9:00 PM",
+    "services": "Not yet verified",
+    "source": "User-provided field record; verification pending"
+  },
+  {
+    "id": 2,
+    "name": "Jalkeshwor Pharmacy",
+    "location": "Narephat, Jadibuti",
+    "category": "Pharmacy",
+    "hours": 12,
+    "opening": "9:00 AM",
+    "closing": "9:00 PM",
+    "services": "Not yet verified",
+    "source": "User-provided field record; verification pending"
+  },
+  {
+    "id": 3,
+    "name": "Surjan Pharmacy",
+    "location": "Jadibuti Bus Stop",
+    "category": "Pharmacy",
+    "hours": 10,
+    "opening": "10:00 AM",
+    "closing": "8:00 PM",
+    "services": "Not yet verified",
+    "source": "User-provided field record; verification pending"
+  },
+  {
+    "id": 4,
+    "name": "Sudha Ayurvedic Pharmacy",
+    "location": "Jadibuti, Koteshwor",
+    "category": "Pharmacy",
+    "hours": 12,
+    "opening": "9:00 AM",
+    "closing": "9:00 PM",
+    "services": "Not yet verified",
+    "source": "User-provided field record; verification pending"
+  },
+  {
+    "id": 5,
+    "name": "Jadibuti Health Care",
+    "location": "Kot Devi Marg, Jadibuti",
+    "category": "Pharmacy",
+    "hours": 15,
+    "opening": "6:00 AM",
+    "closing": "9:00 PM",
+    "services": "Not yet verified",
+    "source": "User-provided field record; verification pending"
+  },
+  {
+    "id": 6,
+    "name": "Janasewa Pharmacy",
+    "location": "Devasthal Marg, Jadibuti",
+    "category": "Pharmacy",
+    "hours": 12,
+    "opening": "9:00 AM",
+    "closing": "9:00 PM",
+    "services": "Not yet verified",
+    "source": "User-provided field record; verification pending"
+  },
+  {
+    "id": 7,
+    "name": "Kotdevi Pharmacy",
+    "location": "Kot Devi Marg, Jadibuti",
+    "category": "Pharmacy",
+    "hours": 11.5,
+    "opening": "10:00 AM",
+    "closing": "9:30 PM",
+    "services": "Not yet verified",
+    "source": "User-provided field record; verification pending"
+  },
+  {
+    "id": 8,
+    "name": "Prabesh Medical Hall",
+    "location": "Sagar Marg, Jadibuti",
+    "category": "Pharmacy",
+    "hours": 24,
+    "opening": "24 hours",
+    "closing": "24 hours",
+    "services": "Not yet verified",
+    "source": "User-provided field record; 24-hour availability to be confirmed"
+  },
+  {
+    "id": 9,
+    "name": "Prakash Medical Hall",
+    "location": "Kot Devi Marg, Jadibuti",
+    "category": "Pharmacy",
+    "hours": 14,
+    "opening": "7:00 AM",
+    "closing": "9:00 PM",
+    "services": "Not yet verified",
+    "source": "User-provided field record; verification pending"
+  },
+  {
+    "id": 10,
+    "name": "Sparsha Pharmacy",
+    "location": "Kot Devi Marg, Jadibuti",
+    "category": "Pharmacy",
+    "hours": 13,
+    "opening": "8:00 AM",
+    "closing": "9:00 PM",
+    "services": "Not yet verified",
+    "source": "User-provided field record; verification pending"
+  },
+  {
+    "id": 11,
+    "name": "Bagmati Pharmacies Medical Centre",
+    "location": "House No. 232, Koteshwor",
+    "category": "Pharmacy",
+    "hours": 16,
+    "opening": "6:00 AM",
+    "closing": "10:00 PM",
+    "services": "Not yet verified",
+    "source": "User-provided field record; verification pending"
+  },
+  {
+    "id": 12,
+    "name": "Kathmandu Pharmacies",
+    "location": "House No. 177, Koteshwor",
+    "category": "Pharmacy",
+    "hours": 11,
+    "opening": "10:00 AM",
+    "closing": "9:00 PM",
+    "services": "Not yet verified",
+    "source": "User-provided field record; verification pending"
+  },
+  {
+    "id": 13,
+    "name": "Suman Pharmacies Clinic",
+    "location": "Narephant",
+    "category": "Pharmacy",
+    "hours": 12,
+    "opening": "9:00 AM",
+    "closing": "9:00 PM",
+    "services": "Not yet verified",
+    "source": "User-provided field record; verification pending"
+  },
+  {
+    "id": 14,
+    "name": "Sherpa Pharmacies Clinic",
+    "location": "House No. 154, Koteshwor",
+    "category": "Pharmacy",
+    "hours": 11.5,
+    "opening": "10:00 AM",
+    "closing": "9:30 PM",
+    "services": "Not yet verified",
+    "source": "User-provided field record; verification pending"
+  },
+  {
+    "id": 15,
+    "name": "Shila Pharmacies",
+    "location": "House No. 238, Koteshwor",
+    "category": "Pharmacy",
+    "hours": 14,
+    "opening": "8:00 AM",
+    "closing": "10:00 PM",
+    "services": "Not yet verified",
+    "source": "User-provided field record; verification pending"
+  }
+]
